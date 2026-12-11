@@ -2,6 +2,8 @@
 
 An interactive, evolutionary "Tree of Life" for computing and IT careers. Built as a research companion for high school students completing a career research paper based on BLS.gov (Occupational Outlook Handbook) and O\*NET Online data.
 
+**[Use it in your browser](https://michaelaperry.github.io/CITTreeofLife/)**: nothing to install or sign up for.
+
 ## Using it in class
 
 Use the career tree to narrow a research topic, open a role for its details, and
